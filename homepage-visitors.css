@@ -1199,45 +1199,14 @@ abs {
 .award-list time { color: var(--accent-dark); font-variant-numeric: tabular-nums; font-weight: 700; }
 .visitor-panel {
   margin: 14px 0 34px;
-  overflow: hidden;
+  padding: 12px;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: #fff;
 }
-.visitor-total { margin: 16px 12px 5px; text-align: center; color: var(--accent-dark); font-weight: 700; font-variant-numeric: tabular-nums; }
-.visitor-map { position: relative; margin: 4px 12px 0; overflow: hidden; border-radius: 6px; background: var(--background); }
-.visitor-map-link { display: block; }
-.visitor-map svg { display: block; width: 100%; height: auto; aspect-ratio: 900 / 365; }
-.visitor-map svg:focus-visible, .visitor-map-link:focus-visible { outline-offset: -2px; }
-.visitor-map svg.is-zoomed { cursor: grab; touch-action: none; }
-.visitor-map svg.is-moving { cursor: grabbing; }
-.visitor-map circle { fill: var(--accent); fill-opacity: .76; stroke: #fff; stroke-width: 1.5; }
-.map-controls { position: absolute; bottom: 7px; left: 7px; display: grid; gap: 3px; }
-.map-controls button {
-  display: grid;
-  place-items: center;
-  width: 29px;
-  height: 29px;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  background: #fff;
-  color: var(--accent-dark);
-  font: 18px/1 Arial, sans-serif;
-  cursor: pointer;
-}
-.map-controls button:hover:not(:disabled) { background: var(--soft); }
-.map-controls button:disabled { opacity: .5; cursor: default; }
-.visitor-panel figcaption { margin: 8px 12px 12px; text-align: center; font-size: 13px; color: var(--muted); }
+.visitor-map-link { display: block; max-width: 600px; margin: 0 auto; }
+.visitor-map-link img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.visitor-panel figcaption { margin: 9px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
 .visitor-panel figcaption a { text-decoration: underline; text-underline-offset: .17em; }
 .visitor-detail { padding: 26px 0 34px; }
 .visitor-detail h1 { margin: 18px 0 12px; }
-.visitor-breakdown {
-  width: 100%;
-  border-collapse: collapse;
-  background: #fff;
-  font-variant-numeric: tabular-nums;
-}
-.visitor-breakdown th, .visitor-breakdown td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
-.visitor-breakdown thead { background: var(--soft); color: var(--accent-dark); }
-.visitor-breakdown th:last-child, .visitor-breakdown td:last-child { text-align: right; }
