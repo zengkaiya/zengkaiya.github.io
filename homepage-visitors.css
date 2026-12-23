@@ -1098,13 +1098,7 @@ abs {
 }
 .profile-body { grid-area: bio; align-self: end; }
 .profile-contact { grid-area: contacts; align-self: start; }
-.profile-photo {
-  grid-area: portrait;
-  width: 184px;
-  max-width: 100%;
-  overflow: hidden;
-  border-radius: 8px;
-}
+.profile-photo { grid-area: portrait; }
 .profile h1 { margin: 14px 0 17px; font-size: 28px; font-weight: 400; text-align: center; }
 .contact-copy {
   padding: 0;
@@ -1117,13 +1111,7 @@ abs {
   margin: 10px 0 12px;
   background: linear-gradient(to right, transparent, var(--border) 20%, var(--border) 80%, transparent);
 }
-.profile-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  transform: scale(1.45);
-  transform-origin: right 12%;
-}
+.profile-photo img { display: block; width: 184px; max-width: 100%; height: auto; border-radius: 8px; }
 .school-icon { width: 1em; height: 1em; vertical-align: -2px; margin-right: 2px; }
 .collaboration-note {
   margin: 0 0 24px;
