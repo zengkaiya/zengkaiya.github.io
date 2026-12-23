@@ -1197,16 +1197,5 @@ abs {
 }
 .award-list li::before { content: ""; width: 6px; height: 6px; margin-right: 2px; background: var(--accent); transform: translateY(-2px) rotate(45deg); }
 .award-list time { color: var(--accent-dark); font-variant-numeric: tabular-nums; font-weight: 700; }
-.visitor-panel {
-  margin: 14px 0 34px;
-  padding: 12px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: #fff;
-}
-.visitor-map-link { display: block; max-width: 600px; margin: 0 auto; }
-.visitor-map-link img { display: block; width: 100%; height: auto; border-radius: 6px; }
-.visitor-panel figcaption { margin: 9px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
-.visitor-panel figcaption a { text-decoration: underline; text-underline-offset: .17em; }
 .visitor-detail { padding: 26px 0 34px; }
 .visitor-detail h1 { margin: 18px 0 12px; }
